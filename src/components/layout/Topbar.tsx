@@ -1,6 +1,6 @@
 import { Menu, Moon, Search, SunMedium, LogOut } from 'lucide-react'
 import { useEffect, useState } from 'react'
-import { useAuth } from '../../context/AuthContext'
+import { useAuth } from '../../hooks/useAuth'
 
 interface TopbarProps {
   onMenuClick: () => void
